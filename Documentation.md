@@ -2,19 +2,10 @@
 
 EchoScript has a built in System Class with methods system:print(text), system:exit(int), and system:time()
 
-Examples:
+### Examples:
+system:print('test')
 
-`
-system:print('Hello World!')
-`
-
-`
-var x = 50 
-<br/><br/>
-system:print(x)
-`
-
-`
-var time = system:time()\
+var time = system:time()
 system:print(time)
-`
+
+system:exit(0)
