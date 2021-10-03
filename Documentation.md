@@ -9,11 +9,11 @@ system:print('Hello World!')
 `
 
 `
-var x = 50<br>
+var x = 50<br/>
 system:print(x)
 `
 
 `
-var time = system:time()<br>
+var time = system:time()<br/>
 system:print(time)
 `
