@@ -16,3 +16,4 @@ system:print(x)
 `
 var time = system:time()
 system:print(time)
+`
