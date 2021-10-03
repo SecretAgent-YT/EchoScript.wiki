@@ -9,7 +9,7 @@ system:print('Hello World!')
 `
 
 `
-var x = 50__
+var x = 50  
 system:print(x)
 `
 
