@@ -14,6 +14,6 @@ system:print(x)
 `
 
 `
-var time = system:time()__
+var time = system:time()\
 system:print(time)
 `
